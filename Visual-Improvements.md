@@ -1,8 +1,3 @@
-# Macros How-To
-You can find the write-up on configuring the macros to support your setup [here](https://github.com/iAmbrosius/fbl-macros/wiki/Macros-How-To).
-
-Do note that several macros are dependent on other modules to function.
-
 # Visual improvements with CustomCSS and Luminous UI
 The [Custom CSS Rules module](https://foundryvtt.com/packages/custom-css/) is a lifesaver when something breaks visually. In addition I feel that the [Luminous UI module](https://foundryvtt.com/packages/luminous/) fits the system's theme better overall.
 
