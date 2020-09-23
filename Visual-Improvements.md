@@ -1,15 +1,16 @@
 The [Custom CSS Rules module](https://foundryvtt.com/packages/custom-css/) is a lifesaver when something breaks visually. In addition I feel that the [Luminous UI module](https://foundryvtt.com/packages/luminous/) fits the system's theme better overall.
 
 With some customized CSS and the UI you can go from this:
-[Picture of vanilla system]
+![vanilla fbl system example](https://github.com/iAmbrosius/fbl-macros/blob/master/wikiassets/vanilla.png)
 
 To this:
-[Picture of modded system]
+![modded fbl system example](https://github.com/iAmbrosius/fbl-macros/blob/master/wikiassets/modded.png)
 
 The code snippets you can paste into the Custom CSS module are explained below.
 
 ## Custom CSS
 Note that changes to CSS ONLY affect the world you activate the CSS module and copy the snippets into.
+![screenshot of the css rules](https://github.com/iAmbrosius/fbl-macros/blob/master/wikiassets/CustomCSS.png)
 
 1. `#logo {display:none;}` - This removes the anvil Foundry logo.
 2. `ol#controls.app.control-tools.flexcol {top: 0px;}` - This moves the tool bar up so it occupies the space of where the anvil logo was.
