@@ -3,7 +3,7 @@ The macros in this module might require some configuration depending on how you 
 ***
 
 # D66
-The D66 macro is fairly simple. Chat in FoundryVTT supports HTML formatting, and this macro consists only of simple HTML. To make it look like the example below, you need to use the [CustomCss Module link] with [CSS rules found here].
+The D66 macro is fairly simple. Chat in FoundryVTT supports HTML formatting, and this macro consists only of simple HTML. To make it look like the example below, you need to use the [Custom CSS module](https://foundryvtt.com/packages/custom-css/) with the [CSS snippets found here](https://github.com/iAmbrosius/fbl-macros/wiki/Visual-Improvements#custom-css).
 {image}
 
 # Dice Roller
