@@ -1,4 +1,4 @@
-CustomCSS and Luminous UI
+# CustomCSS and Luminous UI
 The [Custom CSS Rules module](https://foundryvtt.com/packages/custom-css/) is a lifesaver when something breaks visually. In addition I feel that the [Luminous UI module](https://foundryvtt.com/packages/luminous/) fits the system's theme better overall.
 
 With some customized CSS and the UI you can go from this:
