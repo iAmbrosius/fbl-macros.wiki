@@ -53,7 +53,10 @@ In addition! Because the Forbidden Lands system supports Critical Injuries as in
 # Mental Horror
 Note! The rolltable is in this macro named: `Horror Trauma`. This macro functions almost exactly the same as the one above. If your rolltable only contains text results you need to do the same edit as you did in the Critical Injuries macro.
 
-# TBA: 
-"Init: Deal to player" and "Init: Reset and Shuffle" and weather macros (if you want to use these make sure to install the [FXMaster Module](https://foundryvtt.com/packages/fxmaster/).
+# Init: Deal to Player & Reset and Shuffle
+These macros are dependent on the [Card Support (Unofficial) module](https://foundryvtt.com/packages/cardsupport/). They assume that you have a "Deck subfolder" in your jounal tab named `Initiative`. If you do not, delete and re-import your initiative cards, and make sure to name the deck Initiative.
+
+# Weather Macros
+The weather macros named `Crows`, `Fog`, `Topdown Rain`, and `Snow` are dependent on the [FXMaster Module](https://foundryvtt.com/packages/fxmaster/). Install the module and click the macros when on your map scene.
 
 
